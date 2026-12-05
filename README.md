@@ -20,7 +20,7 @@ My current focus areas include:
 #### 👷 Check out what I'm currently working on
 
 - [cilium/cilium](https://github.com/cilium/cilium) - eBPF-based Networking, Security, and Observability (3 weeks ago)
-- [ray-project/ray](https://github.com/ray-project/ray) - Ray is an AI compute engine. Ray consists of a core distributed runtime and a set of AI Libraries for accelerating ML workloads. (3 weeks ago)
+- [ray-project/ray](https://github.com/ray-project/ray) - Ray is an AI compute engine. Ray consists of a core distributed runtime and a set of AI Libraries for accelerating ML workloads. (4 weeks ago)
 - [OneSizeFitsQuorum/git-tips](https://github.com/OneSizeFitsQuorum/git-tips) - 33 条常用 git 命令详解 (1 month ago)
 - [apache/hadoop](https://github.com/apache/hadoop) - Apache Hadoop (1 month ago)
 - [apache/thrift](https://github.com/apache/thrift) - Apache Thrift (1 month ago)
@@ -51,8 +51,8 @@ My current focus areas include:
 
 #### 🔨 Check out my recent pull requests
 
-- [[Train] Feed fixed tensor-parallel groups through their leaders](https://github.com/OneSizeFitsQuorum/ray/pull/42) on [OneSizeFitsQuorum/ray](https://github.com/OneSizeFitsQuorum/ray) (today)
-- [cilium-cli: use longest prefix matching for hybrid subnet groups](https://github.com/cilium/cilium/pull/50373) on [cilium/cilium](https://github.com/cilium/cilium) (3 days ago)
+- [[Train] Feed fixed tensor-parallel groups through their leaders](https://github.com/OneSizeFitsQuorum/ray/pull/42) on [OneSizeFitsQuorum/ray](https://github.com/OneSizeFitsQuorum/ray) (1 day ago)
+- [cilium-cli: use longest prefix matching for hybrid subnet groups](https://github.com/cilium/cilium/pull/50373) on [cilium/cilium](https://github.com/cilium/cilium) (4 days ago)
 - [[Data][Train] Share streaming input across tensor-parallel ranks](https://github.com/ray-project/ray/pull/68340) on [ray-project/ray](https://github.com/ray-project/ray) (2 weeks ago)
 - [subnet: clear hybrid topology when configuration is removed](https://github.com/cilium/cilium/pull/49875) on [cilium/cilium](https://github.com/cilium/cilium) (4 weeks ago)
 - [datapath: reconcile hybrid routes after topology changes](https://github.com/cilium/cilium/pull/49874) on [cilium/cilium](https://github.com/cilium/cilium) (4 weeks ago)
