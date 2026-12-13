@@ -43,11 +43,11 @@ My current focus areas include:
 
 #### 👯 Check out my recent followers
 
+- [zeng1230](https://github.com/zeng1230)
 - [Kos-M](https://github.com/Kos-M)
 - [feiyiiii](https://github.com/feiyiiii)
 - [kpopdev](https://github.com/kpopdev)
 - [qian0817](https://github.com/qian0817)
-- [lhzds](https://github.com/lhzds)
 
 #### 🔨 Check out my recent pull requests
 
