@@ -19,7 +19,7 @@ My current focus areas include:
 
 #### 👷 Check out what I'm currently working on
 
-- [ray-project/ray](https://github.com/ray-project/ray) - Ray is an AI compute engine. Ray consists of a core distributed runtime and a set of AI Libraries for accelerating ML workloads. (2 days ago)
+- [ray-project/ray](https://github.com/ray-project/ray) - Ray is an AI compute engine. Ray consists of a core distributed runtime and a set of AI Libraries for accelerating ML workloads. (3 days ago)
 - [cilium/cilium](https://github.com/cilium/cilium) - eBPF-based Networking, Security, and Observability (1 month ago)
 - [OneSizeFitsQuorum/git-tips](https://github.com/OneSizeFitsQuorum/git-tips) - 33 条常用 git 命令详解 (1 month ago)
 - [apache/hadoop](https://github.com/apache/hadoop) - Apache Hadoop (1 month ago)
@@ -35,7 +35,7 @@ My current focus areas include:
 
 #### ⭐ Check out my recent stars
 
-- [trycua/cua](https://github.com/trycua/cua) - Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation. (1 day ago)
+- [trycua/cua](https://github.com/trycua/cua) - Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation. (2 days ago)
 - [agentskills/agentskills](https://github.com/agentskills/agentskills) - Specification and documentation for Agent Skills (1 month ago)
 - [agentplugins/agent-plugins-spec](https://github.com/agentplugins/agent-plugins-spec) - Agent Plugins — An open standard for packaging agent extensions as distributable plugins (1 month ago)
 - [astral-sh/uv](https://github.com/astral-sh/uv) - An extremely fast Python package and project manager, written in Rust. (1 month ago)
@@ -51,7 +51,7 @@ My current focus areas include:
 
 #### 🔨 Check out my recent pull requests
 
-- [[Train] Feed fixed tensor-parallel groups through their leaders](https://github.com/OneSizeFitsQuorum/ray/pull/42) on [OneSizeFitsQuorum/ray](https://github.com/OneSizeFitsQuorum/ray) (1 week ago)
+- [[Train] Feed fixed tensor-parallel groups through their leaders](https://github.com/OneSizeFitsQuorum/ray/pull/42) on [OneSizeFitsQuorum/ray](https://github.com/OneSizeFitsQuorum/ray) (2 weeks ago)
 - [cilium-cli: use longest prefix matching for hybrid subnet groups](https://github.com/cilium/cilium/pull/50373) on [cilium/cilium](https://github.com/cilium/cilium) (2 weeks ago)
 - [[Data][Train] Share streaming input across tensor-parallel ranks](https://github.com/ray-project/ray/pull/68340) on [ray-project/ray](https://github.com/ray-project/ray) (4 weeks ago)
 - [subnet: clear hybrid topology when configuration is removed](https://github.com/cilium/cilium/pull/49875) on [cilium/cilium](https://github.com/cilium/cilium) (1 month ago)
