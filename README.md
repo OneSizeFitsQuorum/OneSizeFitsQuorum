@@ -45,9 +45,9 @@ My current focus areas include:
 
 - [zeng1230](https://github.com/zeng1230)
 - [feiyiiii](https://github.com/feiyiiii)
-- [kpopdev](https://github.com/kpopdev)
 - [qian0817](https://github.com/qian0817)
 - [lhzds](https://github.com/lhzds)
+- [vildan-seker](https://github.com/vildan-seker)
 
 #### 🔨 Check out my recent pull requests
 
