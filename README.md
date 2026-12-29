@@ -51,10 +51,10 @@ My current focus areas include:
 
 #### 🔨 Check out my recent pull requests
 
-- [subnet: reject topologies exceeding the BPF map capacity](https://github.com/cilium/cilium/pull/50963) on [cilium/cilium](https://github.com/cilium/cilium) (4 days ago)
-- [[Core] Support autoscaling in multiprocessing.Pool and the Joblib backend](https://github.com/ray-project/ray/pull/69376) on [ray-project/ray](https://github.com/ray-project/ray) (4 days ago)
+- [subnet: reject topologies exceeding the BPF map capacity](https://github.com/cilium/cilium/pull/50963) on [cilium/cilium](https://github.com/cilium/cilium) (5 days ago)
+- [[Core] Support autoscaling in multiprocessing.Pool and the Joblib backend](https://github.com/ray-project/ray/pull/69376) on [ray-project/ray](https://github.com/ray-project/ray) (5 days ago)
 - [[Train] Feed fixed tensor-parallel groups through their leaders](https://github.com/OneSizeFitsQuorum/ray/pull/42) on [OneSizeFitsQuorum/ray](https://github.com/OneSizeFitsQuorum/ray) (3 weeks ago)
-- [cilium-cli: use longest prefix matching for hybrid subnet groups](https://github.com/cilium/cilium/pull/50373) on [cilium/cilium](https://github.com/cilium/cilium) (3 weeks ago)
+- [cilium-cli: use longest prefix matching for hybrid subnet groups](https://github.com/cilium/cilium/pull/50373) on [cilium/cilium](https://github.com/cilium/cilium) (4 weeks ago)
 - [[Data][Train] Share streaming input across tensor-parallel ranks](https://github.com/ray-project/ray/pull/68340) on [ray-project/ray](https://github.com/ray-project/ray) (1 month ago)
 
 #### 📜 Check out my recent blog posts
