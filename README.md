@@ -35,7 +35,7 @@ My current focus areas include:
 
 #### ⭐ Check out my recent stars
 
-- [trycua/cua](https://github.com/trycua/cua) - Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation. (1 week ago)
+- [trycua/cua](https://github.com/trycua/cua) - Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation. (2 weeks ago)
 - [agentskills/agentskills](https://github.com/agentskills/agentskills) - Specification and documentation for Agent Skills (1 month ago)
 - [agentplugins/agent-plugins-spec](https://github.com/agentplugins/agent-plugins-spec) - Agent Plugins — An open standard for packaging agent extensions as distributable plugins (1 month ago)
 - [astral-sh/uv](https://github.com/astral-sh/uv) - An extremely fast Python package and project manager, written in Rust. (1 month ago)
@@ -51,8 +51,8 @@ My current focus areas include:
 
 #### 🔨 Check out my recent pull requests
 
-- [subnet: reject topologies exceeding the BPF map capacity](https://github.com/cilium/cilium/pull/50963) on [cilium/cilium](https://github.com/cilium/cilium) (5 days ago)
-- [[Core] Support autoscaling in multiprocessing.Pool and the Joblib backend](https://github.com/ray-project/ray/pull/69376) on [ray-project/ray](https://github.com/ray-project/ray) (5 days ago)
+- [subnet: reject topologies exceeding the BPF map capacity](https://github.com/cilium/cilium/pull/50963) on [cilium/cilium](https://github.com/cilium/cilium) (6 days ago)
+- [[Core] Support autoscaling in multiprocessing.Pool and the Joblib backend](https://github.com/ray-project/ray/pull/69376) on [ray-project/ray](https://github.com/ray-project/ray) (6 days ago)
 - [[Train] Feed fixed tensor-parallel groups through their leaders](https://github.com/OneSizeFitsQuorum/ray/pull/42) on [OneSizeFitsQuorum/ray](https://github.com/OneSizeFitsQuorum/ray) (3 weeks ago)
 - [cilium-cli: use longest prefix matching for hybrid subnet groups](https://github.com/cilium/cilium/pull/50373) on [cilium/cilium](https://github.com/cilium/cilium) (4 weeks ago)
 - [[Data][Train] Share streaming input across tensor-parallel ranks](https://github.com/ray-project/ray/pull/68340) on [ray-project/ray](https://github.com/ray-project/ray) (1 month ago)
